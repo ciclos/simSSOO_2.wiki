@@ -10,7 +10,7 @@ Aplicación web didáctica para practicar la gestión de memoria en sistemas ope
 
 **Codigo**
 
-**COMMIT 1. Particiones fijas. Dibujo de las particiones. **
+**COMMIT 1. Particiones fijas. Dibujo de las particiones.**
 
 <img width="738" height="30" alt="image" src="https://github.com/user-attachments/assets/b5fb3f5a-f61a-44ee-9b8e-a8a88f9d2aa5" />
 
@@ -26,3 +26,21 @@ https://sass-lang.com/documentation/at-rules/control/for/
 
 Sass interpolation **#{$i}**:
 https://sass-lang.com/documentation/interpolation/
+
+**COMMIT 2. Particiones fijas. Dibujo de los procesos.**
+
+<img width="748" height="678" alt="image" src="https://github.com/user-attachments/assets/93be90be-b2d2-4f3c-8e6c-9fb042a631b4" />
+
+<img width="947" height="273" alt="image" src="https://github.com/user-attachments/assets/8c67df6b-9c15-4a09-8a41-e42099d7bfda" />
+
+Para este 2º COMMIT reaprovechamos casi todo el partial de particiones.
+Solo añadimos ajustes mínimos de espaciado con **margin-bottom** para separar mejor los contenedores y sus elementos internos.
+Además, mantenemos la generación automática de tamaños con @each y el mapa de tamaños ya definido, evitando crear clases manualmente.
+Como ajuste de alineación con las pautas del aula virtual, el enfoque ha sido cambiado con mapa + @each en lugar de hacer uso del @for.
+
+**Webgrafia**
+https://www.w3schools.com/css/css_margin.asp
+https://sass-lang.com/documentation/at-rules/control/each/
+https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/5-SASS
+
+
