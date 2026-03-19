@@ -40,7 +40,9 @@ Como ajuste de alineación con las pautas del aula virtual, el enfoque ha sido c
 
 **Webgrafia**
 https://www.w3schools.com/css/css_margin.asp
+
 https://sass-lang.com/documentation/at-rules/control/each/
+
 https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/5-SASS
 
 
