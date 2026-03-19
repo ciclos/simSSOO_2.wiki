@@ -39,6 +39,7 @@ Además, mantenemos la generación automática de tamaños con @each y el mapa d
 Como ajuste de alineación con las pautas del aula virtual, el enfoque ha sido cambiado con mapa + @each en lugar de hacer uso del @for.
 
 **Webgrafia**
+
 https://www.w3schools.com/css/css_margin.asp
 
 https://sass-lang.com/documentation/at-rules/control/each/
