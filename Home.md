@@ -16,6 +16,9 @@ Aplicación web didáctica para practicar la gestión de memoria en sistemas ope
 
 <img width="840" height="247" alt="image" src="https://github.com/user-attachments/assets/7eac8697-9b9d-4caa-a40f-1ffaea9d87e1" />
 
+<img width="639" height="261" alt="image" src="https://github.com/user-attachments/assets/9dba05b6-cc4a-4b5c-9110-6b2a3db0e3aa" />
+
+
 **Webgrafia**
 
 Repositorio de clase (ejemplo usado):
@@ -32,6 +35,9 @@ https://sass-lang.com/documentation/interpolation/
 <img width="748" height="678" alt="image" src="https://github.com/user-attachments/assets/93be90be-b2d2-4f3c-8e6c-9fb042a631b4" />
 
 <img width="947" height="273" alt="image" src="https://github.com/user-attachments/assets/8c67df6b-9c15-4a09-8a41-e42099d7bfda" />
+
+<img width="632" height="427" alt="image" src="https://github.com/user-attachments/assets/7e74798d-64ae-46be-90ed-23ab098a2dd1" />
+
 
 Para este 2º COMMIT reaprovechamos casi todo el partial de particiones.
 Solo añadimos ajustes mínimos de espaciado con **margin-bottom** para separar mejor los contenedores y sus elementos internos.
