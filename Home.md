@@ -54,6 +54,15 @@ El bucle @each: Es lo que más tiempo me ahorra. En lugar de crear 5 o 10 clases
 
 **Flexbox en la memoria:** Lo he usado para que las particiones mantengan siempre el mismo espacio entre ellas (gap) y se apilen perfectamente sin importar cuántas añadamos.
 
+**WEBGRAFIA**
+Documentación oficial de SASS (@each y Maps): (https://sass-lang.com/documentation/at-rules/control/each)
+
+MDN Web Docs - Posicionamiento CSS: Para el manejo de flujos absolute y relative. (https://developer.mozilla.org/es/docs/Web/CSS/position)
+
+CSS-Tricks - A Guide to Flexbox: Para el alineamiento del botón con margin-top: auto.(https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+
+W3Schools - CSS Pseudo-elements: Uso de ::after para contenido dinámico. (https://www.w3schools.com/css/css_pseudo_elements.asp)
+
 **COMMIT 2. Particiones fijas. Dibujo de los procesos. **
 
 **COMMIT 3. Particiones fijas. Drag and drop. ** 
