@@ -24,7 +24,7 @@ Vamos a comentar los aspectos mas importantes para este primer COMMIT y de como 
  Es un detalle de prevision. Ahora no se ven, pero es la "chuleta" que usaremos en los siguientes commits para que el programa sepa si un proceso cabe o no en ese hueco.
 
 **Semantica:**
- Uso <section> y <div> para que el codigo sea facil de leer y cada componente (memoria, particiones, botón) este bien localizado.
+ Uso "section" y "div" para que el codigo sea facil de leer y cada componente (memoria, particiones, botón) este bien localizado.
 
 **SCSS:**
 
