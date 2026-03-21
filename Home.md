@@ -78,21 +78,29 @@ Esta clase es la que aplicamos en el HTML cuando una particion no esta vacia. Si
 
 **WEBGRAFIA**
 
-Documentación oficial de SASS (@each y Maps):
+Documentación oficial de SASS (@each y Maps): 
 
-(https://sass-lang.com/documentation/at-rules/control/each)
+https://sass-lang.com/documentation/at-rules/control/each
 
-MDN Web Docs - Posicionamiento CSS: Para el manejo de flujos absolute y relative.
+MDN Web Docs - Posicionamiento CSS: 
 
-(https://developer.mozilla.org/es/docs/Web/CSS/position)
+https://developer.mozilla.org/es/docs/Web/CSS/position
 
-CSS-Tricks - A Guide to Flexbox: Para el alineamiento del botón con margin-top: auto.
+CSS-Tricks - A Guide to Flexbox: 
 
-(https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
+https://css-tricks.com/snippets/css/a-guide-to-flexbox/
 
-W3Schools - CSS Pseudo-elements: Uso de ::after para contenido dinámico.
+MDN - Uso de atributos de datos (data-*): 
 
-(https://www.w3schools.com/css/css_pseudo_elements.asp)
+https://developer.mozilla.org/es/docs/Learn/HTML/Howto/Use_data_attributes
+
+MDN - Variables CSS (Custom Properties): 
+
+https://developer.mozilla.org/es/docs/Web/CSS/Using_CSS_custom_properties
+
+W3Schools - CSS Pseudo-elements:
+
+https://www.w3schools.com/css/css_pseudo_elements.asp
 
 
 
