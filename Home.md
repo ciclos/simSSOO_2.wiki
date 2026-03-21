@@ -124,6 +124,8 @@ Conseguimos el aspecto exterior del contenedor con sus lineas discontinuas y un 
 
 <img width="206" height="103" alt="image" src="https://github.com/user-attachments/assets/a7f3c210-a536-4cfc-b2f8-8ab8e50610de" />
 
+<img width="225" height="716" alt="image" src="https://github.com/user-attachments/assets/0ee9fabf-482f-4827-81c2-4079d6e3a875" />
+
 Por ultimo la regla referente a la disposicion de la colocacion de los numeros que acompañan a cada proceso en su parte izquierda damos un tamaño de 0.2rem y top y bottom para su correcta colocacion. 
 
 **Webgrafia**
