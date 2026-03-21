@@ -104,7 +104,6 @@ Lo primero es en el HTML declarar un contenedor principal, que recoja ambas secc
 
 <img width="1919" height="1022" alt="image" src="https://github.com/user-attachments/assets/f53a4000-fba9-4f94-a43b-dcb917271200" />
 
-<img width="272" height="649" alt="image" src="https://github.com/user-attachments/assets/1612c6ac-4d4c-4c4f-ab8d-64d7c0081b53" />
 
 **SCSS**
 Para lograr posicionarlos uno al lado del otro añado en el archivo **_base.scss** 
