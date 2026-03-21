@@ -11,7 +11,7 @@ Web interactiva para entender cómo un sistema operativo gestiona la memoria, pr
 
 ## **3. Codigo**
 
-### **COMMIT 1. Particiones fijas. Dibujo de las particiones. **
+### **COMMIT 1. Particiones fijas. Dibujo de las particiones.**
 
 Vamos a comentar los aspectos mas importantes para este primer COMMIT y de como hemos conseguido recrear una version del wireframe de ejemplo que tenemos en el aulaVirtual.
 
@@ -105,7 +105,7 @@ https://www.w3schools.com/css/css_pseudo_elements.asp
 
 
 
-### **COMMIT 2. Particiones fijas. Dibujo de los procesos. **
+### **COMMIT 2. Particiones fijas. Dibujo de los procesos.**
 
 Para lograr este 2º COMMIT no es necesaria la creacion de mucho codigo ya que muchas de las cosas las heredamos de archivo _particion.scss.
 
@@ -144,15 +144,15 @@ MDN Web Docs - Layouts con Flexbox https://developer.mozilla.org/es/docs/Learn/C
 Complete Guide to CSS Positoning (CSS-Tricks): https://css-tricks.com/almanac/properties/p/position/
 
 
-### **COMMIT 3. Particiones fijas. Drag and drop. ** 
+### **COMMIT 3. Particiones fijas. Drag and drop.** 
 https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/8-Drag/1-tresEnRaya/5-funcionesGeneralizadas
 
-### **COMMIT 4. Particiones fijas. Calculo del espacio disponible. Tooltip. **
+### **COMMIT 4. Particiones fijas. Calculo del espacio disponible. Tooltip.**
 https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/3-Flex/Propiedades_Flex
 
 ### **COMMIT 5. Particiones fijas. Limitación drag and drop según espacio.**
 
-### **COMMIT 6. Particiones fijas. Creación de procesos nuevos. **
+### **COMMIT 6. Particiones fijas. Creación de procesos nuevos.**
 
 ### **COMMIT 7. Particiones fijas. Creación de particiones nuevas.**
 
