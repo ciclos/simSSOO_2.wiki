@@ -106,6 +106,39 @@ https://www.w3schools.com/css/css_pseudo_elements.asp
 
 **COMMIT 2. Particiones fijas. Dibujo de los procesos. **
 
+Para lograr este 2º COMMIT no es necesaria la creacion de mucho codigo ya que muchas de las cosas las heredamos de archivo _particion.scss.
+
+<img width="1210" height="560" alt="image" src="https://github.com/user-attachments/assets/c5065039-b8ee-4a44-a9a9-8370f8c13782" />
+
+Lo primero es en el HTML declarar un contenedor principal, que recoja ambas secciones para asi encuadrarlo todo y distribuirlo en secciones separadas para lograr el resultado de 2 contenedores separados entre si. Resaltar tambien el uso de las etiquetas "span" gracias a ellas nos sera mas facil poder distribuir la informacion numerica interna que acompaña a cada proceso obteniendo asi una version mas fiel al wireframe que tenemos en el aulaVirtual.
+
+<img width="1919" height="1022" alt="image" src="https://github.com/user-attachments/assets/f53a4000-fba9-4f94-a43b-dcb917271200" />
+
+<img width="272" height="649" alt="image" src="https://github.com/user-attachments/assets/1612c6ac-4d4c-4c4f-ab8d-64d7c0081b53" />
+
+**SCSS**
+Para lograr posicionarlos uno al lado del otro añado en el archivo **_base.scss** 
+
+<img width="975" height="184" alt="image" src="https://github.com/user-attachments/assets/839751ce-7166-4fbd-bab3-3db091b6ed1d" />
+
+Con estas pocas reglas somos capaces de alinear nuestros contenedores correctamente y se distribullan uno a cada lado de la pantalla para que no se solapen y todo este claro en todo momento.
+
+**_proceso.scss**
+
+<img width="1216" height="356" alt="image" src="https://github.com/user-attachments/assets/2600b844-5d64-44f7-b95f-1afa2f1cd67d" />
+<img width="869" height="256" alt="image" src="https://github.com/user-attachments/assets/a2356137-ee50-4b4d-910f-3246c73d7f8c" />
+
+Conseguimos el aspecto exterior del contenedor con sus lineas discontinuas y un fondo transparente declaramos un display: none; para ocultar el cuadrito blanco ::after, usamos tambien la regla important! para que el color prevalezca por encima del color que teniamos declarado en .particion "aqua".
+
+Por ultimo la regla referente a la disposicion de la colocacion de los numeros que acompañan a cada proceso en su parte izquierda damos un tamaño de 0.2rem y top y bottom para su correcta colocacion. 
+
+<img width="206" height="103" alt="image" src="https://github.com/user-attachments/assets/a7f3c210-a536-4cfc-b2f8-8ab8e50610de" />
+
+
+
+ 
+
+
 **COMMIT 3. Particiones fijas. Drag and drop. ** 
 https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/8-Drag/1-tresEnRaya/5-funcionesGeneralizadas
 
