@@ -51,16 +51,30 @@ Como el boton es una cosa muy específica, lo separo ahi para que no moleste en 
 **margin-top: auto**: Este es el "truco" para que el boton se vaya siempre al fondo de la caja gris, da igual cuántas particiones haya arriba.
 
 **_particion.scss**
-<img width="692" height="611" alt="image" src="https://github.com/user-attachments/assets/18a3deb1-9c79-4aba-b663-e78b9161d5ac" />
-<img width="696" height="298" alt="image" src="https://github.com/user-attachments/assets/8d6423e1-f35f-4f1c-a5c8-a0dcac048030" />
 
-El bucle @each: Es lo que más tiempo me ahorra. En lugar de crear 5 o 10 clases a mano, dejo que SASS haga las cuentas de la altura y rellene el texto de los megas solo. Si cambio el mapa de variables, se actualiza todo aquí.
+<img width="306" height="569" alt="Captura de pantalla 2026-03-21 122028" src="https://github.com/user-attachments/assets/22cab71e-deb7-4a6d-a34b-1c7a350cd71e" />
 
-**Uso de ::after:** Me parece la forma mas limpia de poner los MB fuera de la memoria. Asi el HTML no tiene etiquetas vacias que solo sirven para decorar; el CSS se encarga de "dibujar" ese cuadrito blanco a la derecha.
+<img width="1233" height="251" alt="image" src="https://github.com/user-attachments/assets/d1345322-af38-4040-bef8-9819a099b3f1" />
 
-**Posicionamiento relativo/absoluto:** Es fundamental para que las etiquetas de tamaño (tanto las de fuera como las de dentro cuando esta ocupada) sepan respecto a quéecaja tienen que colocarse. Sin el relative en la particion, se descolocaría todo el esquema.
+Este codigo scss nos pinta el tablero padre "cuadrito gris" o contenedor principal que contiene la informacion de todo los demas contenedores. A resaltar el uso de flex-direction: column para que las particiones se guarden una debajo de otra y el gap para darle la misma separacion entre ellas.
 
-**Flexbox en la memoria:** Lo he usado para que las particiones mantengan siempre el mismo espacio entre ellas (gap) y se apilen perfectamente sin importar cuántas añadamos.
+<img width="632" height="212" alt="image" src="https://github.com/user-attachments/assets/e43a01d4-50bb-4e60-9612-bcbd816d5e67" />
+
+Con este .particion dibujamos los contenedores hijos dentro del contenedor principal "cuadritos azules". Position: relative para que cualquier cosa que posicione de forma "absoluta" dentro sepa que su punto de referencia es esta caja azul y no el borde de la pantalla.
+
+<img width="717" height="340" alt="image" src="https://github.com/user-attachments/assets/9fadf872-e363-483e-99d9-ead796083ce1" />
+
+Es el cuadrito blanco que aparece a la derecha indicando el tamaño total de la particion, creamos visualmente el cuadrito blanco sin tener que añadir mas etiquetas en el html, la clave es el left: 100% para "empujar" el cuadro fuera de la particion azul. Al ser absoluto puedo moverlo con total libertad para que quede alineado al lado.
+
+<img width="574" height="239" alt="image" src="https://github.com/user-attachments/assets/a283f6e0-ade5-487e-9e1d-6f744af99348" />
+
+El bucle @each me permite generar los tamaños de golpe evitando tener que escribir clases una por una, sass recorre mi lista de tamaños y calcula la altura de la caja y rellena el texto del cuadrito blanco con los megas correspondientes.
+
+
+<img width="199" height="120" alt="image" src="https://github.com/user-attachments/assets/539795cf-f5bc-4e4b-867f-afddc82001d6" />
+<img width="659" height="293" alt="image" src="https://github.com/user-attachments/assets/143deba3-39f2-4d4b-9361-18110c54a95b" />
+
+Esta clase es la que aplicamos en el HTML cuando una particion no esta vacia. Sirve para organizar los textos que van dentro de la caja azul. Usamos de nuevo position: absolute para el tam interno. Al hacerlo asi puedo enviar el texto de los megas a la esquina superior derecha sin que empuje el nombre del proceso. El nombre se queda centrado gracias al flexbox que pusimos en la clase .particion, y con el font-weight: 700 nos aseguramos de que se lea bien quien esta ocupando ese sitio.
 
 **WEBGRAFIA**
 
