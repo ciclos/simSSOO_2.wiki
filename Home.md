@@ -79,30 +79,17 @@ Esta clase es la que aplicamos en el HTML cuando una particion no esta vacia. Si
 
 **WEBGRAFIA**
 
-Documentación oficial de SASS (@each y Maps): 
-
 https://sass-lang.com/documentation/at-rules/control/each
-
-MDN Web Docs - Posicionamiento CSS: 
 
 https://developer.mozilla.org/es/docs/Web/CSS/position
 
-CSS-Tricks - A Guide to Flexbox: 
-
 https://css-tricks.com/snippets/css/a-guide-to-flexbox/
-
-MDN - Uso de atributos de datos (data-*): 
 
 https://developer.mozilla.org/es/docs/Learn/HTML/Howto/Use_data_attributes
 
-MDN - Variables CSS (Custom Properties): 
-
 https://developer.mozilla.org/es/docs/Web/CSS/Using_CSS_custom_properties
 
-W3Schools - CSS Pseudo-elements:
-
 https://www.w3schools.com/css/css_pseudo_elements.asp
-
 
 
 ### **COMMIT 2. Particiones fijas. Dibujo de los procesos.**
@@ -139,13 +126,49 @@ Por ultimo la regla referente a la disposicion de la colocacion de los numeros q
 
 **Webgrafia**
 
-MDN Web Docs - Layouts con Flexbox https://developer.mozilla.org/es/docs/Learn/CSS/CSS_layout/Flexbox
+https://developer.mozilla.org/es/docs/Learn/CSS/CSS_layout/Flexbox
 
-Complete Guide to CSS Positoning (CSS-Tricks): https://css-tricks.com/almanac/properties/p/position/
+https://css-tricks.com/almanac/properties/p/position/
 
 
 ### **COMMIT 3. Particiones fijas. Drag and drop.** 
 https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/8-Drag/1-tresEnRaya/5-funcionesGeneralizadas
+
+Para este COMMIT 3 el ejemplo aportado en el aulaVirtual por el profesor nos ha ayudado mucho con las funciones Drag and drop ya que tan solo hemos tenido que hacer una pequeña adaptacion a nuestro proyecto de clase y cambiar pequeños detalles dentro del codigo como vamos a ver a continuacion:
+
+<img width="856" height="100" alt="image" src="https://github.com/user-attachments/assets/874572b1-e83e-45f3-9d3c-f6155bdff928" />
+
+Hemos ajustado las "var" que teniamos en el codigo de ejemplo https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/8-Drag/1-tresEnRaya/5-funcionesGeneralizadas para que apuntaran a nuestras clases especificas de nuestro HTML
+
+<img width="1261" height="152" alt="image" src="https://github.com/user-attachments/assets/bb5bb59f-3148-4a27-bcfe-38152a17b3c3" />
+<img width="690" height="26" alt="image" src="https://github.com/user-attachments/assets/b410bb44-a464-445f-8486-51f9fc38f3d4" />
+
+Tambien hemos añadido en la funcion **hacerDropable(particiones)** un pequeño if para controlar que el usuario no pueda añadir un proceso si la particion esta ocupada 
+<img width="830" height="108" alt="image" src="https://github.com/user-attachments/assets/5d735660-9282-4d4b-a3bf-65775a2d8ee1" />
+
+El resto del JS se mantiene por el que tenemos a modo de ejemplo del repo de DIW, con esto conseguido pasar de tener dos contenedores con texto plano a tener algo interactivo dentro de nuestro proyecto.
+
+<img width="1588" height="821" alt="image" src="https://github.com/user-attachments/assets/0c69f1d0-eae7-49f0-bc28-0f79506572db" />
+
+El ultimo ajusto añadido en este COMMIT lo aportamos dentro del partial _particion.scss
+
+<img width="844" height="197" alt="image" src="https://github.com/user-attachments/assets/c17e87fc-e201-4620-8d99-6c7cce9c18b4" />
+
+Indicamos que la particion esta ocupada con la regla border y con position hacemos que se superponga correctamente y ocupe el total del conteneddor con width y height.Finalmente conseguimos el objetivo de que el usuario pueda interactuar con ambos contenedores y tambien que vea visualmente que particiones estan ocupadase en rojo.
+
+<img width="1625" height="852" alt="image" src="https://github.com/user-attachments/assets/b7efa72d-bf5c-4ccc-a299-4efb6f4b1afe" />
+
+
+**Webgrafia**
+
+https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/8-Drag/1-tresEnRaya/5-funcionesGeneralizadas
+
+https://developer.mozilla.org/es/docs/Web/API/HTML_Drag_and_Drop_API
+
+https://developer.mozilla.org/es/docs/Web/API/ParentNode/children
+
+https://eliseovega.github.io/css_posicionamiento.html
+
 
 ### **COMMIT 4. Particiones fijas. Calculo del espacio disponible. Tooltip.**
 https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/3-Flex/Propiedades_Flex
