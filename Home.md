@@ -38,6 +38,7 @@ H1/H2: Centrados para que no se queden pegados a la izquierda.
 .panel-memoria: Damos el ancho de la variable (30%) y lo centramos en la pantalla. Es el sitio donde va a vivir todo el simulador.
 
 <img width="716" height="162" alt="image" src="https://github.com/user-attachments/assets/59a1306a-00e0-441f-b0c8-fa29e748abad" />
+<img width="1911" height="128" alt="Captura de pantalla 2026-03-21 121959" src="https://github.com/user-attachments/assets/956a7110-58f9-447c-95de-839577a3c09b" />
 
 Como el boton es una cosa muy específica, lo separo ahi para que no moleste en el codigo de la memoria.
 **align-self:** center: Para que el boton no ocupe todo el ancho y se quede centrado.
