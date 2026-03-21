@@ -28,9 +28,11 @@ Vamos a comentar los aspectos mas importantes para este primer COMMIT y de como 
 
 **SCSS:**
 
+**_base.scss**
+
 Tratamos de hacer partials para cada componente con el objetivo de tener todo lo mas aislado posible y asi poder reutilizar codigo evitando malas practicas. 
 
-**_base.scss**
+
 <img width="627" height="321" alt="image" src="https://github.com/user-attachments/assets/e1600133-066d-465d-9fd1-83050e49defd" />
 
 Aqui dejo lo que "sujeta" el diseño general.
