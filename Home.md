@@ -1,17 +1,17 @@
-**SimSSOO_2 - Documentación**
+# **SimSSOO_2 - Documentación**
 
-**1. La aplicación en una frase:**
+## **1. La aplicación en una frase:**
 
 Web interactiva para entender cómo un sistema operativo gestiona la memoria, probando con procesos y particiones de forma práctica
 
-**2. Wireframes**
+## **2. Wireframes**
 
 <img width="768" height="532" alt="image" src="https://github.com/user-attachments/assets/d6ed03a9-84a6-491f-9c0d-302ed3eecef2" />
 <img width="738" height="526" alt="image" src="https://github.com/user-attachments/assets/2d6d6160-4c20-4533-ab78-1904247c0198" />
 
-**3. Codigo**
+## **3. Codigo**
 
-**COMMIT 1. Particiones fijas. Dibujo de las particiones. **
+### **COMMIT 1. Particiones fijas. Dibujo de las particiones. **
 
 Vamos a comentar los aspectos mas importantes para este primer COMMIT y de como hemos conseguido recrear una version del wireframe de ejemplo que tenemos en el aulaVirtual.
 
@@ -105,7 +105,7 @@ https://www.w3schools.com/css/css_pseudo_elements.asp
 
 
 
-**COMMIT 2. Particiones fijas. Dibujo de los procesos. **
+### **COMMIT 2. Particiones fijas. Dibujo de los procesos. **
 
 Para lograr este 2º COMMIT no es necesaria la creacion de mucho codigo ya que muchas de las cosas las heredamos de archivo _particion.scss.
 
@@ -137,29 +137,31 @@ Por ultimo la regla referente a la disposicion de la colocacion de los numeros q
 
 <img width="206" height="103" alt="image" src="https://github.com/user-attachments/assets/a7f3c210-a536-4cfc-b2f8-8ab8e50610de" />
 
+**Webgrafia**
+
+MDN Web Docs - Layouts con Flexbox https://developer.mozilla.org/es/docs/Learn/CSS/CSS_layout/Flexbox
+
+Complete Guide to CSS Positoning (CSS-Tricks): https://css-tricks.com/almanac/properties/p/position/
 
 
- 
-
-
-**COMMIT 3. Particiones fijas. Drag and drop. ** 
+### **COMMIT 3. Particiones fijas. Drag and drop. ** 
 https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/8-Drag/1-tresEnRaya/5-funcionesGeneralizadas
 
-**COMMIT 4. Particiones fijas. Calculo del espacio disponible. Tooltip. **
+### **COMMIT 4. Particiones fijas. Calculo del espacio disponible. Tooltip. **
 https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/3-Flex/Propiedades_Flex
 
-**COMMIT 5. Particiones fijas. Limitación drag and drop según espacio.**
+### **COMMIT 5. Particiones fijas. Limitación drag and drop según espacio.**
 
-**COMMIT 6. Particiones fijas. Creación de procesos nuevos. **
+### **COMMIT 6. Particiones fijas. Creación de procesos nuevos. **
 
-**COMMIT 7. Particiones fijas. Creación de particiones nuevas.**
+### **COMMIT 7. Particiones fijas. Creación de particiones nuevas.**
 
-**COMMIT 8. Particiones fijas. Calculo de direcciones fisicas en función del tamaño de las particiones.**
+### **COMMIT 8. Particiones fijas. Calculo de direcciones fisicas en función del tamaño de las particiones.**
 
-**COMMIT 9. Particiones fijas. Pantalla reubicación.**
+### **COMMIT 9. Particiones fijas. Pantalla reubicación.**
 https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/7-Skeleton/cambio%20tema
 
-**COMMIT 10. Particiones fijas. Tour inicial.**
+### **COMMIT 10. Particiones fijas. Tour inicial.**
 
 
 
