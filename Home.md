@@ -120,11 +120,11 @@ Con estas pocas reglas somos capaces de alinear nuestros contenedores correctame
 
 Conseguimos el aspecto exterior del contenedor con sus lineas discontinuas y un fondo transparente declaramos un display: none; para ocultar el cuadrito blanco ::after, usamos tambien la regla important! para que el color prevalezca por encima del color que teniamos declarado en .particion "aqua".
 
-Por ultimo la regla referente a la disposicion de la colocacion de los numeros que acompañan a cada proceso en su parte izquierda damos un tamaño de 0.2rem y top y bottom para su correcta colocacion. 
-
 <img width="869" height="256" alt="image" src="https://github.com/user-attachments/assets/a2356137-ee50-4b4d-910f-3246c73d7f8c" />
 
 <img width="206" height="103" alt="image" src="https://github.com/user-attachments/assets/a7f3c210-a536-4cfc-b2f8-8ab8e50610de" />
+
+Por ultimo la regla referente a la disposicion de la colocacion de los numeros que acompañan a cada proceso en su parte izquierda damos un tamaño de 0.2rem y top y bottom para su correcta colocacion. 
 
 **Webgrafia**
 
