@@ -220,7 +220,19 @@ https://eliseovega.github.io/css_posicionamiento.html
 
 ### **COMMIT 4. Particiones fijas. Calculo del espacio disponible. Tooltip.**
 
-https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/3-Flex/Propiedades_Flex  
+https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/3-Flex/Propiedades_Flex 
+
+#### **Refactorización y limpieza previa**
+Antes de meternos con las "mates" del espacio disponible, hemos tenido que hacer una limpieza general. En el Commit 1 pusimos procesos fijos para que se viera bien el diseño, pero ahora que el simulador es interactivo, esos procesos estáticos daban problemas de lógica.
+
+* **Memoria limpia**: Hemos movido VSCode y Calculadora al panel de la izquierda. Ahora la memoria empieza vacía de verdad para que el cálculo de espacio sea real desde el principio.
+* **Adiós a `.ocupada`**: Hemos simplificado el SCSS. Ya no necesitamos una clase extra para poner el borde rojo; ahora el CSS es más inteligente y detecta cuando una partición tiene otra dentro para pintarla de rojo automáticamente.
+* **Arreglo del "bug" del Tooltip**: Al añadir el `<span>` del tooltip, el Drag and Drop dejó de funcionar porque el código contaba ese `span` como si fuera un proceso ocupando el hueco.
+
+> **El cambio clave en JS:**
+> Hemos cambiado `if (this.children.length > 0)` por `if (this.querySelector(".particion"))`. 
+>
+> De esta forma, el programa ignora el `span` del tooltip y solo bloquea el hueco si realmente hay otro proceso metido. 
 
 ---
 
