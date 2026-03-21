@@ -72,6 +72,7 @@ El bucle @each me permite generar los tamaños de golpe evitando tener que escri
 
 
 <img width="199" height="120" alt="image" src="https://github.com/user-attachments/assets/539795cf-f5bc-4e4b-867f-afddc82001d6" />
+
 <img width="659" height="293" alt="image" src="https://github.com/user-attachments/assets/143deba3-39f2-4d4b-9361-18110c54a95b" />
 
 Esta clase es la que aplicamos en el HTML cuando una particion no esta vacia. Sirve para organizar los textos que van dentro de la caja azul. Usamos de nuevo position: absolute para el tam interno. Al hacerlo asi puedo enviar el texto de los megas a la esquina superior derecha sin que empuje el nombre del proceso. El nombre se queda centrado gracias al flexbox que pusimos en la clase .particion, y con el font-weight: 700 nos aseguramos de que se lea bien quien esta ocupando ese sitio.
