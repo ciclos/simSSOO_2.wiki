@@ -30,20 +30,27 @@ Vamos a comentar los aspectos mas importantes para este primer COMMIT y de como 
 
 Tratamos de hacer partials para cada componente con el objetivo de tener todo lo mas aislado posible y asi poder reutilizar codigo evitando malas practicas. 
 
+**_base.scss**
 <img width="627" height="321" alt="image" src="https://github.com/user-attachments/assets/e1600133-066d-465d-9fd1-83050e49defd" />
 
 Aqui dejo lo que "sujeta" el diseño general.
 H1/H2: Centrados para que no se queden pegados a la izquierda.
 
-.panel-memoria: Damos el ancho de la variable (30%) y lo centramos en la pantalla. Es el sitio donde va a vivir todo el simulador.
+panel-memoria: Damos el ancho de la variable (30%) y lo centramos en la pantalla. Es el sitio donde va a vivir todo el simulador.
+
+<img width="1911" height="128" alt="Captura de pantalla 2026-03-21 121959" src="https://github.com/user-attachments/assets/956a7110-58f9-447c-95de-839577a3c09b" />
+
+**_boton.scss**
+
+<img width="412" height="221" alt="image" src="https://github.com/user-attachments/assets/90a38139-c50c-4d1f-956a-215d4c15c057" />
 
 <img width="716" height="162" alt="image" src="https://github.com/user-attachments/assets/59a1306a-00e0-441f-b0c8-fa29e748abad" />
-<img width="1911" height="128" alt="Captura de pantalla 2026-03-21 121959" src="https://github.com/user-attachments/assets/956a7110-58f9-447c-95de-839577a3c09b" />
 
 Como el boton es una cosa muy específica, lo separo ahi para que no moleste en el codigo de la memoria.
 **align-self:** center: Para que el boton no ocupe todo el ancho y se quede centrado.
 **margin-top: auto**: Este es el "truco" para que el boton se vaya siempre al fondo de la caja gris, da igual cuántas particiones haya arriba.
 
+**_particion.scss**
 <img width="692" height="611" alt="image" src="https://github.com/user-attachments/assets/18a3deb1-9c79-4aba-b663-e78b9161d5ac" />
 <img width="696" height="298" alt="image" src="https://github.com/user-attachments/assets/8d6423e1-f35f-4f1c-a5c8-a0dcac048030" />
 
