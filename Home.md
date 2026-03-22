@@ -238,6 +238,28 @@ Antes de meternos con las "mates" del espacio disponible, hemos tenido que hacer
 Corrección del error en el Tooltip: Al añadir el <span> del mensaje informativo, el Drag and Drop dejo de funcionar. Esto ocurria porque el codigo original contaba cualquier elemento hijo como si fuera un proceso ocupando el hueco. Se ha corregido la logica para que el programa ignore el tooltip y solo detecte elementos con la clase .particion. 
 
 <img width="785" height="103" alt="image" src="https://github.com/user-attachments/assets/5ff0b5aa-7100-4d7b-8e31-fd2d1e853f34" />
+
+
+#### **COMMIT 4 Codigo añadido para este apartado.**
+
+Lo primero que hemos cambiado ha sido el html como hemos comentado en la refactorizacion.
+
+
+<img width="946" height="455" alt="Captura de pantalla 2026-03-22 140202" src="https://github.com/user-attachments/assets/5990049c-9e2d-4591-b1c9-0b4dd735da6d" />
+
+Dejamos limpio el contenedor de las memorias, y añadimos <span class="tooltiptext"></span> a cada <div> de esta seccion.
+
+<img width="1174" height="318" alt="image" src="https://github.com/user-attachments/assets/2cc701fb-b182-4e26-909c-60b12fc73d46" />
+
+Ya tenemos todos nuestros procesos recogidos en la seccion de procesos, añadimos "." a los data-tam para que el calculo del tooltip se realice correctamente ya que para mayor precision y evitar errores de calculo si dejaramos numeros enteros no se ajustaria correctamente para procesos que ocupen tamaños de memoria que utilicen decimales.
+
+<img width="1174" height="318" alt="image" src="https://github.com/user-attachments/assets/16a83977-96a3-47be-8a14-b8be7d930d7c" />
+
+Eliminamos ocupada de nuestra etiqueta class de nuestros <div> ya que ya no es necesario y como hemos hablado antes eso ya ha sido refactorizado dentro del partials de _particion.scss al quitar los procesos fijos que añadimos en el COMMIT 1. Dejando ahora cada div correctamente ajustado solo con sus etiquetas de span para la distribucion de los datos de cada proceso y el id que tambien necesitamos para que el drag and drop sea posible.
+
+
+
+
 ---
 
 ### **COMMIT 5. Particiones fijas. Limitación drag and drop según espacio.**
