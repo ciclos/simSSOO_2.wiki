@@ -244,10 +244,11 @@ Corrección del error en el Tooltip: Al añadir el <span> del mensaje informativ
 
 Lo primero que hemos cambiado ha sido el html como hemos comentado en la refactorizacion.
 
-
 <img width="946" height="455" alt="Captura de pantalla 2026-03-22 140202" src="https://github.com/user-attachments/assets/5990049c-9e2d-4591-b1c9-0b4dd735da6d" />
 
-Dejamos limpio el contenedor de las memorias, y añadimos <span class="tooltiptext"></span> a cada <div> de esta seccion.
+
+Dejamos limpio el contenedor de las memorias, y añadimos span class="tooltiptext" a cada <div> de esta seccion.
+
 
 <img width="1174" height="318" alt="image" src="https://github.com/user-attachments/assets/2cc701fb-b182-4e26-909c-60b12fc73d46" />
 
