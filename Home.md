@@ -230,15 +230,16 @@ Antes de meternos con las "mates" del espacio disponible, hemos tenido que hacer
 <img width="1638" height="797" alt="image" src="https://github.com/user-attachments/assets/aeba7553-0291-43fb-ba85-b05a73ff0cc7" />
 
 
-* **Adiós a `.ocupada`**: Hemos simplificado el SCSS. Ya no necesitamos una clase extra para poner el borde rojo; ahora el CSS es más inteligente y detecta cuando una partición tiene otra dentro para pintarla de rojo automáticamente.
+* **Adiós a .ocupada**: He simplificado el SCSS, ya no necesitamos una clase extra para poner el borde rojo ya que ahora el CSS es más inteligente y detecta cuando una particion tiene otra dentro para pintarla de rojo automaticamente.
 
 <img width="661" height="270" alt="image" src="https://github.com/user-attachments/assets/a5e19849-6f8a-4e39-bebd-4250fad9765b" />
 
-* **Arreglo del "bug" del Tooltip**: Al añadir el `<span>` del tooltip, el Drag and Drop dejó de funcionar porque el código contaba ese `span` como si fuera un proceso ocupando el hueco.
-> **El cambio clave en JS:**
-> Hemos cambiado `if (this.children.length > 0)` por `if (this.querySelector(".particion"))`. 
->
-> De esta forma, el programa ignora el `span` del tooltip y solo bloquea el hueco si realmente hay otro proceso metido. 
+* **Arreglo del "bug" del Tooltip**: Al añadir el <span> del tooltip, el Drag and Drop dejo de funcionar porque el codigo contaba ese `span` como si fuera un proceso ocupando el hueco.
+
+ **El cambio clave en JS:**
+ Hemos cambiado if (this.children.length > 0) por if (this.querySelector(".particion")). 
+
+ De esta forma, el programa ignora el span del tooltip y solo bloquea el hueco si realmente hay otro proceso metido. 
 
 <img width="785" height="103" alt="image" src="https://github.com/user-attachments/assets/5ff0b5aa-7100-4d7b-8e31-fd2d1e853f34" />
 ---
