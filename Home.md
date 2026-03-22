@@ -230,11 +230,9 @@ Antes de meternos con las "mates" del espacio disponible, hemos tenido que hacer
 <img width="1638" height="797" alt="image" src="https://github.com/user-attachments/assets/aeba7553-0291-43fb-ba85-b05a73ff0cc7" />
 
 
-* **Adiós a .ocupada**: He simplificado el SCSS, ya no necesitamos una clase extra para poner el borde rojo ya que ahora el CSS es más inteligente y detecta cuando una particion tiene otra dentro para pintarla de rojo automaticamente.
+* **Eliminamos .ocupada**: He simplificado el SCSS, ya no necesitamos una clase extra para poner el borde rojo ya que ahora el CSS es más inteligente y detecta cuando una particion tiene otra dentro para pintarla de rojo automaticamente.
 
 <img width="661" height="270" alt="image" src="https://github.com/user-attachments/assets/a5e19849-6f8a-4e39-bebd-4250fad9765b" />
-
-* **Arreglo del "bug" del Tooltip**: Al añadir el <span> del tooltip, el Drag and Drop dejo de funcionar porque el codigo contaba ese `span` como si fuera un proceso ocupando el hueco.
 
  **El cambio clave en JS:**
 Corrección del error en el Tooltip: Al añadir el <span> del mensaje informativo, el Drag and Drop dejo de funcionar. Esto ocurria porque el codigo original contaba cualquier elemento hijo como si fuera un proceso ocupando el hueco. Se ha corregido la logica para que el programa ignore el tooltip y solo detecte elementos con la clase .particion. 
