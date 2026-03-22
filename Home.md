@@ -237,9 +237,7 @@ Antes de meternos con las "mates" del espacio disponible, hemos tenido que hacer
 * **Arreglo del "bug" del Tooltip**: Al añadir el <span> del tooltip, el Drag and Drop dejo de funcionar porque el codigo contaba ese `span` como si fuera un proceso ocupando el hueco.
 
  **El cambio clave en JS:**
- Hemos cambiado if (this.children.length > 0) por if (this.querySelector(".particion")). 
-
- De esta forma, el programa ignora el span del tooltip y solo bloquea el hueco si realmente hay otro proceso metido. 
+Corrección del error en el Tooltip: Al añadir el <span> del mensaje informativo, el Drag and Drop dejo de funcionar. Esto ocurria porque el codigo original contaba cualquier elemento hijo como si fuera un proceso ocupando el hueco. Se ha corregido la logica para que el programa ignore el tooltip y solo detecte elementos con la clase .particion. 
 
 <img width="785" height="103" alt="image" src="https://github.com/user-attachments/assets/5ff0b5aa-7100-4d7b-8e31-fd2d1e853f34" />
 ---
