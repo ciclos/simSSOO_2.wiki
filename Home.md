@@ -281,20 +281,13 @@ Aquí básicamente juego con varias propiedades para colocar bien el tooltip y q
 
 #### **El JavaScript del cálculo**
 
-Por último, el JS que hace que todo esto tenga sentido.
+Por último, el JS que hace que todo esto funcione. Me he basado en el ejemplo de Diego pero adaptándolo para que las "mates" cuadren con los procesos que arrastramos.
 
-Partiendo del ejemplo del profesor y adaptándolo a mi código, he conseguido que el tooltip muestre cuánta memoria queda libre en cada partición.
-
-La idea es sencilla:
-- cojo el tamaño de la partición  
-- miro si tiene algún proceso dentro  
-- y hago la resta  
-
-Todavía tengo que afinar mejor esta lógica en los siguientes commits, pero para este punto el objetivo era dejar la base funcionando.
+Como se ve en los comentarios de la captura, la clave ha sido usar **this** para que el cálculo se haga solo en la partición donde tenemos el ratón y el **parseFloat** para que los decimales de los megas no den errores raros.
 
 <img width="1166" height="555" alt="image" src="https://github.com/user-attachments/assets/68f234e5-c05b-4470-b440-10f3bb83ce56" />
 
-
+Todavía tengo que afinar mejor esta lógica en los siguientes commits, pero para este punto el objetivo era dejar la base funcionando.
 
 ---
 
