@@ -289,6 +289,14 @@ Como se ve en los comentarios de la captura, la clave ha sido usar **this** para
 
 Todavía tengo que afinar mejor esta lógica en los siguientes commits, pero para este punto el objetivo era dejar la base funcionando.
 
+## **WEBGRAFIA**
+* https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/3-Flex/Propiedades_Flex
+* https://developer.mozilla.org/es/docs/Web/JavaScript/Reference/Global_Objects/parseFloat
+* https://www.w3schools.com/jsref/met_document_queryselectorall.asp
+* https://www.w3schools.com/jsref/event_onmouseover.asp
+* https://css-tricks.com/almanac/properties/z/z-index/
+* https://developer.mozilla.org/en-US/docs/Web/API/HTMLElement/innerText
+
 ---
 
 ### **COMMIT 5. Particiones fijas. Limitación drag and drop según espacio.**
