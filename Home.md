@@ -254,8 +254,6 @@ Dejamos limpio el contenedor de las memorias, y añadimos span class="tooltiptex
 
 Ya tenemos todos nuestros procesos recogidos en la seccion de procesos, añadimos "." a los data-tam para que el calculo del tooltip se realice correctamente ya que para mayor precision y evitar errores de calculo si dejaramos numeros enteros no se ajustaria correctamente para procesos que ocupen tamaños de memoria que utilicen decimales.
 
-<img width="1174" height="318" alt="image" src="https://github.com/user-attachments/assets/16a83977-96a3-47be-8a14-b8be7d930d7c" />
-
 Eliminamos ocupada de nuestra etiqueta class de nuestros <div> ya que ya no es necesario y como hemos hablado antes eso ya ha sido refactorizado dentro del partials de _particion.scss al quitar los procesos fijos que añadimos en el COMMIT 1. Dejando ahora cada div correctamente ajustado solo con sus etiquetas de span para la distribucion de los datos de cada proceso y el id que tambien necesitamos para que el drag and drop sea posible.
 
 
