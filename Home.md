@@ -218,44 +218,81 @@ https://eliseovega.github.io/css_posicionamiento.html
 
 ---
 
-### **COMMIT 4. Particiones fijas. Calculo del espacio disponible. Tooltip.**
+### **COMMIT 4. Particiones fijas. Cálculo del espacio disponible. Tooltip.**
 
 https://github.com/ciclos/DIW/tree/main/EntendiendoCSS/3-Flex/Propiedades_Flex 
 
 #### **Refactorización y limpieza previa**
-Antes de meternos con las "mates" del espacio disponible, hemos tenido que hacer una limpieza general. En el Commit 1 pusimos procesos fijos para que se viera bien el diseño, pero ahora que el simulador es interactivo, esos procesos estáticos daban problemas de lógica.
 
-* **Memoria limpia**: Hemos movido VSCode y Calculadora al panel de la izquierda. Ahora la memoria empieza vacía de verdad para que el cálculo de espacio sea real desde el principio.
+Antes de meternos con las "mates" del espacio disponible, he tenido que hacer una limpieza general. En el Commit 1 puse procesos fijos para que se viera bien el diseño, pero ahora que el simulador ya es interactivo, esos procesos estáticos daban problemas de lógica.
+
+* **Memoria limpia**: He movido VSCode y Calculadora al panel de la izquierda. Ahora la memoria empieza vacía de verdad, así el cálculo del espacio es real desde el principio.
 
 <img width="1638" height="797" alt="image" src="https://github.com/user-attachments/assets/aeba7553-0291-43fb-ba85-b05a73ff0cc7" />
 
-
-* **Eliminamos .ocupada**: He simplificado el SCSS, ya no necesitamos una clase extra para poner el borde rojo ya que ahora el CSS es más inteligente y detecta cuando una particion tiene otra dentro para pintarla de rojo automaticamente.
+* **Eliminamos `.ocupada`**: He simplificado el SCSS. Ya no necesito una clase extra para el borde rojo porque ahora el CSS es más “listo”: detecta cuando una partición tiene algo dentro y la pinta automáticamente.
 
 <img width="661" height="270" alt="image" src="https://github.com/user-attachments/assets/a5e19849-6f8a-4e39-bebd-4250fad9765b" />
 
- **El cambio clave en JS:**
-Corrección del error en el Tooltip: Al añadir el <span> del mensaje informativo, el Drag and Drop dejo de funcionar. Esto ocurria porque el codigo original contaba cualquier elemento hijo como si fuera un proceso ocupando el hueco. Se ha corregido la logica para que el programa ignore el tooltip y solo detecte elementos con la clase .particion. 
+#### **El cambio clave en JS (arreglo del bug)**
+
+**Corrección del error en el Tooltip:**  
+Al añadir el `<span>` del mensaje informativo, el Drag and Drop dejó de funcionar. Esto pasaba porque el código original contaba cualquier elemento hijo como si fuera un proceso ocupando el hueco.
+
+Aquí estaba el fallo.
+
+He ajustado la lógica para que ignore el tooltip y solo tenga en cuenta los elementos que realmente son procesos (los que tienen la clase `.particion`).
 
 <img width="785" height="103" alt="image" src="https://github.com/user-attachments/assets/5ff0b5aa-7100-4d7b-8e31-fd2d1e853f34" />
 
+#### **COMMIT 4 Código añadido para este apartado**
 
-#### **COMMIT 4 Codigo añadido para este apartado.**
+Lo primero que he tocado ha sido el HTML, como he comentado arriba.
 
-Lo primero que hemos cambiado ha sido el html como hemos comentado en la refactorizacion.
+He dejado limpio el contenedor de memoria y he añadido un `<span class="tooltiptext"></span>` dentro de cada partición.
 
 <img width="946" height="455" alt="Captura de pantalla 2026-03-22 140202" src="https://github.com/user-attachments/assets/5990049c-9e2d-4591-b1c9-0b4dd735da6d" />
 
-
-Dejamos limpio el contenedor de las memorias, y añadimos span class="tooltiptext" a cada div de esta seccion.
-
-
 <img width="1174" height="318" alt="image" src="https://github.com/user-attachments/assets/2cc701fb-b182-4e26-909c-60b12fc73d46" />
 
-Ya tenemos todos nuestros procesos recogidos en la seccion de procesos, añadimos "." a los data-tam para que el calculo del tooltip se realice correctamente ya que para mayor precision y evitar errores de calculo si dejaramos numeros enteros no se ajustaria correctamente para procesos que ocupen tamaños de memoria que utilicen decimales.
+Ya tengo todos los procesos recogidos en la parte izquierda.
 
-Eliminamos ocupada de nuestra etiqueta class de nuestros <div> ya que ya no es necesario y como hemos hablado antes eso ya ha sido refactorizado dentro del partials de _particion.scss al quitar los procesos fijos que añadimos en el COMMIT 1. Dejando ahora cada div correctamente ajustado solo con sus etiquetas de span para la distribucion de los datos de cada proceso y el id que tambien necesitamos para que el drag and drop sea posible.
+Aquí un detalle importante:  
+He cambiado los `data-tam` para usar punto (`.`) en vez de coma.  
+Ejemplo: `1.5` en lugar de `1,5`.
 
+Esto lo hago porque luego en JS los cálculos con decimales funcionan mejor así y evito errores raros.
+
+También he quitado la clase `ocupada` de los `<div>`, porque ya no hace falta.  
+Ahora todo eso lo controlo directamente desde el SCSS.
+
+#### **SCSS para el tooltip**
+
+<img width="961" height="391" alt="image" src="https://github.com/user-attachments/assets/4058cc7d-23cc-486d-8182-e67cdcb9a11b" />
+
+Aquí básicamente juego con varias propiedades para colocar bien el tooltip y que no moleste.
+
+* Uso `visibility` para que no esté siempre visible (solo aparece al pasar el ratón).
+* Con `z-index: 1` soluciono un problema importante: sin esto, el tooltip se quedaba detrás del “cuadrito blanco”.
+* Reutilizo el truco de `position: absolute` y `left: 105%` para colocarlo a la derecha sin que se monte encima de la partición.
+
+<img width="362" height="573" alt="image" src="https://github.com/user-attachments/assets/dddcbd4a-6449-4ae0-a8ef-4f9d90a90e21" />
+<img width="468" height="757" alt="image" src="https://github.com/user-attachments/assets/78b9c365-d95c-4958-8448-42eedd9a78ea" />
+
+#### **El JavaScript del cálculo**
+
+Por último, el JS que hace que todo esto tenga sentido.
+
+Partiendo del ejemplo del profesor y adaptándolo a mi código, he conseguido que el tooltip muestre cuánta memoria queda libre en cada partición.
+
+La idea es sencilla:
+- cojo el tamaño de la partición  
+- miro si tiene algún proceso dentro  
+- y hago la resta  
+
+Todavía tengo que afinar mejor esta lógica en los siguientes commits, pero para este punto el objetivo era dejar la base funcionando.
+
+<img width="1166" height="555" alt="image" src="https://github.com/user-attachments/assets/68f234e5-c05b-4470-b440-10f3bb83ce56" />
 
 
 
